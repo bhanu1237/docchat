@@ -1,0 +1,4 @@
+Northwind Demo Co. leave policy (fictional sample).
+Employees receive 24 days of paid annual leave per calendar year.
+Unused annual leave of up to 5 days carries over to the next year.
+Sick leave requires a medical certificate after 3 consecutive days.
